@@ -1,0 +1,11 @@
+# Core dependencies (install via: python install.py)
+# Streamlit is installed separately with --no-deps due to pandas<3 constraint
+# on Windows ARM64 where pandas 3.x is the only available version.
+
+fastapi>=0.115.0
+uvicorn>=0.30.0
+openai>=1.0.0
+supabase==2.13.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+httpx>=0.27.0
